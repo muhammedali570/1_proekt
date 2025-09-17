@@ -1,0 +1,66 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+    font-family: 'Trebuchet MS', 'Lucida Sans Unicode', 'Lucida Grande', 'Lucida Sans', Arial, sans-serif;
+
+}
+.header{
+    display: flex;
+    list-style: none;
+    position: fixed;
+    max-width: 1600px;
+
+}
+.red {
+    display: flex;
+    align-items: center;
+    gap: 60px;
+}
+.red2{
+    display: flex;
+    justify-content: space-between;
+    gap: 100px;
+}
+.logo-img{
+    margin-left: 90px;
+    margin-right: 40px;
+}
+
+.page{
+    padding-top: 40px;
+    padding-bottom: 40px;
+    
+}
+.page-top{
+    border-top: 1px solid #c2c2c2;
+}
+.wrap{
+    width: 100%;
+    max-width: 1700px;
+    margin: auto;
+    padding-left: 15px;
+    padding-right: 15px;
+}
+.red li a{
+    text-decoration: none;
+    list-style: none;
+}
+.img{
+    background-color: chartreuse;
+}
+.text{
+    background-color: chartreuse;
+}
+.title{
+    background-color: chartreuse;
+}
+.bol{
+    background-color: black;
+    color: white;
+    font-size: 10px;
+    border-radius: 18px;
+}
+.bottom{
+
+}
